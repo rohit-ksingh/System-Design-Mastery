@@ -1,0 +1,62 @@
+[
+  {
+    "test": "22 lesson-specific guides, objectives, assignments and direct lectures",
+    "pass": true
+  },
+  {
+    "test": "13 TODO starters and 13 distinct HLD workload contracts",
+    "pass": true
+  },
+  {
+    "test": "All five requested refactoring families",
+    "pass": true
+  },
+  {
+    "test": "Recall Good progression 1,3,7,21 days and Again reset",
+    "pass": true
+  },
+  {
+    "test": "Pacing boundaries at 5,15,35,45 minutes",
+    "pass": true
+  },
+  {
+    "test": "Capacity decimal units and memory shard ceiling",
+    "pass": true
+  },
+  {
+    "test": "Zero workload has no NaN or Infinity",
+    "pass": true
+  },
+  {
+    "test": "HTML escaping rejects injected markup",
+    "pass": true
+  },
+  {
+    "test": "Homepage",
+    "pass": true
+  },
+  {
+    "test": "Completion script",
+    "pass": true
+  },
+  {
+    "test": "Unknown static path",
+    "pass": true
+  },
+  {
+    "test": "Reject foreign origin",
+    "pass": true
+  },
+  {
+    "test": "Reject non-JSON",
+    "pass": true
+  },
+  {
+    "test": "Reject invalid class",
+    "pass": true
+  },
+  {
+    "test": "Unavailable sandbox fails closed",
+    "pass": true
+  }
+]

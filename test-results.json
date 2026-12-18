@@ -1,0 +1,136 @@
+[
+  {
+    "test": "Corrupt local state recovers from backup",
+    "pass": true
+  },
+  {
+    "test": "ConfigRegistry basic",
+    "pass": true,
+    "output": "PASS 3.9039 ms\r\n"
+  },
+  {
+    "test": "ConfigRegistry boundary",
+    "pass": true,
+    "output": "PASS 89.9772 ms\r\n"
+  },
+  {
+    "test": "VendingMachine basic",
+    "pass": true,
+    "output": "PASS 13.9344 ms\r\n"
+  },
+  {
+    "test": "VendingMachine boundary",
+    "pass": true,
+    "output": "PASS 6.5988 ms\r\n"
+  },
+  {
+    "test": "Dispatcher basic",
+    "pass": true,
+    "output": "PASS 27.589 ms\r\n"
+  },
+  {
+    "test": "Dispatcher boundary",
+    "pass": true,
+    "output": "PASS 27.3284 ms\r\n"
+  },
+  {
+    "test": "TicTacToe basic",
+    "pass": true,
+    "output": "PASS 4.9455 ms\r\n"
+  },
+  {
+    "test": "TicTacToe boundary",
+    "pass": true,
+    "output": "PASS 4.52 ms\r\n"
+  },
+  {
+    "test": "ParkingLot basic",
+    "pass": true,
+    "output": "PASS 53.9316 ms\r\n"
+  },
+  {
+    "test": "ParkingLot boundary",
+    "pass": true,
+    "output": "PASS 103.4333 ms\r\n"
+  },
+  {
+    "test": "LruCache basic",
+    "pass": true,
+    "output": "PASS 6.3453 ms\r\n"
+  },
+  {
+    "test": "LruCache boundary",
+    "pass": true,
+    "output": "PASS 49.7009 ms\r\n"
+  },
+  {
+    "test": "TokenBucket basic",
+    "pass": true,
+    "output": "PASS 18.1675 ms\r\n"
+  },
+  {
+    "test": "TokenBucket boundary",
+    "pass": true,
+    "output": "PASS 36.2671 ms\r\n"
+  },
+  {
+    "test": "ExpenseManager basic",
+    "pass": true,
+    "output": "PASS 22.7896 ms\r\n"
+  },
+  {
+    "test": "ExpenseManager boundary",
+    "pass": true,
+    "output": "PASS 38.3664 ms\r\n"
+  },
+  {
+    "test": "Elevator basic",
+    "pass": true,
+    "output": "PASS 1.7213 ms\r\n"
+  },
+  {
+    "test": "Elevator boundary",
+    "pass": true,
+    "output": "PASS 1.7631 ms\r\n"
+  },
+  {
+    "test": "SeatLock basic",
+    "pass": true,
+    "output": "PASS 131.4722 ms\r\n"
+  },
+  {
+    "test": "SeatLock boundary",
+    "pass": true,
+    "output": "PASS 110.8269 ms\r\n"
+  },
+  {
+    "test": "Broker basic",
+    "pass": true,
+    "output": "PASS 134.6704 ms\r\n"
+  },
+  {
+    "test": "Broker boundary",
+    "pass": true,
+    "output": "PASS 102.5889 ms\r\n"
+  },
+  {
+    "test": "ChessMove basic",
+    "pass": true,
+    "output": "PASS 13.1723 ms\r\n"
+  },
+  {
+    "test": "ChessMove boundary",
+    "pass": true,
+    "output": "PASS 16.6164 ms\r\n"
+  },
+  {
+    "test": "HashRing basic",
+    "pass": true,
+    "output": "PASS 468.2182 ms; moved 3274 / 10000\r\n"
+  },
+  {
+    "test": "HashRing boundary",
+    "pass": true,
+    "output": "PASS 466.0199 ms; moved 3274 / 10000\r\n"
+  }
+]

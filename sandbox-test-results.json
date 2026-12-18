@@ -1,0 +1,4 @@
+{
+  "status": "BLOCKED",
+  "reason": "Docker Linux engine is unavailable. Start Docker Desktop with Linux containers."
+}
